@@ -1,0 +1,9 @@
+{"version": 1, "project": "formal",
+ "modules": ["WvletFormal"],
+ "claims": [
+  {"says": "In the activity item model, whatever interleaving of claims, stale reports, cancellations, lease expiries and queue or batch restarts occurs, no attempt id is ever claimed twice.", "theorem": "Wvlet.Activity.claimed_nodup", "about": "model"},
+  {"says": "In the typer model, unify of two types is their least upper bound in the widening order (NULL below every type, int, long, float, double in a chain, error on top).", "theorem": "Wvlet.Typer.unify_isLub", "about": "model"},
+  {"says": "A successful wvlet build order is a permutation of the selection where each model follows the selected models it reads; it fails exactly when the selection has a cycle, and reports a real one.", "theorem": "Wvlet.ModelBuild.buildOrder_spec", "about": "model"},
+  {"says": "If the scope flags the fold relies on are truthful, evaluating the nested SELECT blocks the SQL fold builds from a pipeline gives exactly the rows of running the pipeline.", "theorem": "Wvlet.SqlFold.fold_sound", "about": "model"},
+  {"says": "For every join kind, inputs and ON condition, with disjoint input columns, the plan filter pushdown builds for a WHERE conjunct gives the same rows as the filter over the join.", "theorem": "Wvlet.Pushdown.rewrite_sound", "about": "model"}
+ ]}
